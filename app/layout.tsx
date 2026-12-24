@@ -10,6 +10,7 @@ import {
   localBusinessJsonLd,
   webSiteJsonLd,
 } from "./lib/seo";
+import FestiveMessage from "./components/festive_message";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -105,6 +106,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: jsonLdScript(webSiteJsonLd()) }}
         />
+        <FestiveMessage />
         {children}
       </body>
     </html>

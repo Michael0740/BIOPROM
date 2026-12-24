@@ -2,7 +2,8 @@
 
 import Link from 'next/link';
 import { Mail, MapPin, Phone, ArrowUpRight } from 'lucide-react';
-import logo from '@/public/img/BIOPROM LOGO  B.png'
+/*/import logo from '@/public/img/BIOPROM LOGO  B.png';*/
+import logo from '@/public/img/logo_bioprom_no_back.png';
 import Image from 'next/image'
 import { FaLinkedin } from "react-icons/fa";
 import { FaFacebookSquare } from "react-icons/fa";

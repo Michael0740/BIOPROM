@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import logo from '@/public/img/BIOPROM LOGO.jpg.png';
+import logo from '@/public/img/logo_bioprom_no_back.png';
 import Image from 'next/image'
 
 interface NavItem {
